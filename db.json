@@ -1,0 +1,58 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "small water",
+      "price": 10,
+      "isAddedToCart": false
+    },
+    {
+      "id": "2",
+      "name": "small fries",
+      "price": 20,
+      "isAddedToCart": false
+    },
+    {
+      "id": "3",
+      "name": "small burger",
+      "price": 30,
+      "isAddedToCart": false
+    },
+    {
+      "id": "4",
+      "name": "medium water",
+      "price": 20,
+      "isAddedToCart": false
+    },
+    {
+      "id": "6",
+      "name": "medium burger",
+      "price": 40,
+      "isAddedToCart": false
+    },
+    {
+      "id": "7",
+      "name": "ddd",
+      "price": 20,
+      "isAddedToCart": false
+    },
+    {
+      "id": "8",
+      "name": "large fries",
+      "price": 50,
+      "isAddedToCart": false
+    },
+    {
+      "id": "9",
+      "name": "large burger",
+      "price": 60,
+      "isAddedToCart": false
+    },
+    {
+      "id": "10",
+      "name": "large fries",
+      "price": 50,
+      "isAddedToCart": false
+    }
+  ]
+}
